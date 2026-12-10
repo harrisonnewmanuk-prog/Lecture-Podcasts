@@ -14,14 +14,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 10 Dec 2026 18:11:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:01:31 +0000</lastBuildDate>
+    <item>
+      <title>Powder Metallurgy</title>
+      <itunes:title>Powder Metallurgy</itunes:title>
+      <description>Engineering Manufacture: How metal powders are produced, then blended, compacted and sintered into parts, the benefits and porosity issues of the process, and powder-based additive manufacturing.</description>
+      <itunes:summary>Engineering Manufacture: How metal powders are produced, then blended, compacted and sintered into parts, the benefits and porosity issues of the process, and powder-based additive manufacturing.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/1OkjHEMEcMzv86nOMLaITViJkq4.m4a" length="3368538" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-powder-metallurgy-1OkjHEMEcMzv86nOMLaITViJkq4</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>6:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
     <item>
       <title>Matrices 1</title>
       <itunes:title>Matrices 1</itunes:title>
       <description>Engineering Analysis 1: Writing simultaneous equations as coefficient and augmented matrices, solving them by Gauss elimination with row operations and back substitution, and finding 2×2 and 3×3 determinants.</description>
       <itunes:summary>Engineering Analysis 1: Writing simultaneous equations as coefficient and augmented matrices, solving them by Gauss elimination with row operations and back substitution, and finding 2×2 and 3×3 determinants.</itunes:summary>
       <enclosure url="https://framerusercontent.com/assets/LJ9XaBlPvArghpvBqsMsuO168.m4a" length="1795247" type="audio/x-m4a"/>
-      <guid isPermaLink="false">lecture-notes-matrices-1</guid>
+      <guid isPermaLink="false">lecture-notes-matrices-1-LJ9XaBlPvArghpvBqsMsuO168</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <itunes:duration>5:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
@@ -34,7 +47,7 @@
       <description>Engineering Science: Closed and open systems, the engineering sign convention, isobaric and quasi-equilibrium processes, and work in a closed system.</description>
       <itunes:summary>Engineering Science: Closed and open systems, the engineering sign convention, isobaric and quasi-equilibrium processes, and work in a closed system.</itunes:summary>
       <enclosure url="https://framerusercontent.com/assets/ptoG1Syurbn9JdwmzlTuDkjzaBc.m4a" length="1504627" type="audio/x-m4a"/>
-      <guid isPermaLink="false">lecture-notes-energy-analysis-of-closed-systems</guid>
+      <guid isPermaLink="false">lecture-notes-energy-analysis-of-closed-systems-ptoG1Syurbn9JdwmzlTuDkjzaBc</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
       <itunes:duration>4:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
@@ -47,7 +60,7 @@
       <description>Electrical and Electronic Principles: Reducing a linear circuit to a single source and resistance with Thévenin&#x27;s and Norton&#x27;s theorems, step by step.</description>
       <itunes:summary>Electrical and Electronic Principles: Reducing a linear circuit to a single source and resistance with Thévenin&#x27;s and Norton&#x27;s theorems, step by step.</itunes:summary>
       <enclosure url="https://framerusercontent.com/assets/0tQpJZq6x10v1Mgdhe2yCd6yE10.m4a" length="1718254" type="audio/x-m4a"/>
-      <guid isPermaLink="false">lecture-notes-thevenin-s-and-nortons-theorems</guid>
+      <guid isPermaLink="false">lecture-notes-thevenin-s-and-nortons-theorems-0tQpJZq6x10v1Mgdhe2yCd6yE10</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
       <itunes:duration>4:52</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
@@ -60,7 +73,7 @@
       <description>Electrical and Electronic Principles: Swapping between voltage and current sources, and delta-wye transformations for networks series and parallel rules can&#x27;t simplify.</description>
       <itunes:summary>Electrical and Electronic Principles: Swapping between voltage and current sources, and delta-wye transformations for networks series and parallel rules can&#x27;t simplify.</itunes:summary>
       <enclosure url="https://framerusercontent.com/assets/eL46iu6mL1s2voP7vfsFGyDM58s.m4a" length="1433319" type="audio/x-m4a"/>
-      <guid isPermaLink="false">lecture-notes-source-transformations-and-delta</guid>
+      <guid isPermaLink="false">lecture-notes-source-transformations-and-delta-eL46iu6mL1s2voP7vfsFGyDM58s</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
       <itunes:duration>4:02</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
@@ -73,9 +86,48 @@
       <description>Engineering Science: The first, second and third laws of thermodynamics in a line each.</description>
       <itunes:summary>Engineering Science: The first, second and third laws of thermodynamics in a line each.</itunes:summary>
       <enclosure url="https://framerusercontent.com/assets/j89cZL78sSSOTpS9T76v8OR9TLc.m4a" length="884927" type="audio/x-m4a"/>
-      <guid isPermaLink="false">lecture-notes-introduction-to-thermodynamics</guid>
+      <guid isPermaLink="false">lecture-notes-introduction-to-thermodynamics-j89cZL78sSSOTpS9T76v8OR9TLc</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
       <itunes:duration>2:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Rolling and extrusion</title>
+      <itunes:title>Rolling and extrusion</itunes:title>
+      <description>Engineering Manufacture: Hot and cold rolling, rolling terminology and how extrusion works.</description>
+      <itunes:summary>Engineering Manufacture: Hot and cold rolling, rolling terminology and how extrusion works.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/lDFJehRghrLq3TbiFRYb9Rq71Fk.m4a" length="2931302" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-rolling-and-extrusion-lDFJehRghrLq3TbiFRYb9Rq71Fk</guid>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>5:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Properties of flowing fluids</title>
+      <itunes:title>Properties of flowing fluids</itunes:title>
+      <description>Engineering Science: Types of flow, viscosity, laminar and turbulent flow, Reynolds number and Darcy&#x27;s equation for pipe losses.</description>
+      <itunes:summary>Engineering Science: Types of flow, viscosity, laminar and turbulent flow, Reynolds number and Darcy&#x27;s equation for pipe losses.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/2Cg3K8jqBp4TiV83VUcD0T5zAM.m4a" length="2270965" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-properties-of-flowing-fluids-2Cg3K8jqBp4TiV83VUcD0T5zAM</guid>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>4:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Forging</title>
+      <itunes:title>Forging</itunes:title>
+      <description>Engineering Manufacture: Why forged parts are so strong, the main forging variants and their advantages.</description>
+      <itunes:summary>Engineering Manufacture: Why forged parts are so strong, the main forging variants and their advantages.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/l9UN92VRvyz7iSfd7XvPC2uzLls.m4a" length="2086303" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-forging-l9UN92VRvyz7iSfd7XvPC2uzLls</guid>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>3:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <link>https://harrisonnewman.com/notes</link>
