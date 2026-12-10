@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Lecture Notes</title>
+    <link>https://harrisonnewman.com/notes</link>
+    <language>en-gb</language>
+    <description>Revision episodes made from Harrison&#x27;s university lecture notes: Engineering Analysis, Engineering Science, Electrical and Electronic Principles, Engineering Manufacture and Business Management and Quality.</description>
+    <itunes:summary>Revision episodes made from Harrison&#x27;s university lecture notes: Engineering Analysis, Engineering Science, Electrical and Electronic Principles, Engineering Manufacture and Business Management and Quality.</itunes:summary>
+    <itunes:author>Harrison Newman</itunes:author>
+    <itunes:owner><itunes:name>Harrison Newman</itunes:name></itunes:owner>
+    <itunes:image href="https://framerusercontent.com/images/QhO7vX6IidlFdSHSAABL9rleU.jpg"/>
+    <image><url>https://framerusercontent.com/images/QhO7vX6IidlFdSHSAABL9rleU.jpg</url><title>Lecture Notes</title><link>https://harrisonnewman.com/notes</link></image>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <lastBuildDate>Thu, 10 Dec 2026 18:14:53 +0000</lastBuildDate>
+    <item>
+      <title>Matrices 1</title>
+      <itunes:title>Matrices 1</itunes:title>
+      <description>Engineering Analysis 1: Writing simultaneous equations as coefficient and augmented matrices, solving them by Gauss elimination with row operations and back substitution, and finding 2×2 and 3×3 determinants.</description>
+      <itunes:summary>Engineering Analysis 1: Writing simultaneous equations as coefficient and augmented matrices, solving them by Gauss elimination with row operations and back substitution, and finding 2×2 and 3×3 determinants.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/LJ9XaBlPvArghpvBqsMsuO168.m4a" length="1795247" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-matrices-1</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>5:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Energy analysis of closed systems</title>
+      <itunes:title>Energy analysis of closed systems</itunes:title>
+      <description>Engineering Science: Closed and open systems, the engineering sign convention, isobaric and quasi-equilibrium processes, and work in a closed system.</description>
+      <itunes:summary>Engineering Science: Closed and open systems, the engineering sign convention, isobaric and quasi-equilibrium processes, and work in a closed system.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/ptoG1Syurbn9JdwmzlTuDkjzaBc.m4a" length="1504627" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-energy-analysis-of-closed-systems</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>4:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Thevenin’s and Nortons theorems</title>
+      <itunes:title>Thevenin’s and Nortons theorems</itunes:title>
+      <description>Electrical and Electronic Principles: Reducing a linear circuit to a single source and resistance with Thévenin&#x27;s and Norton&#x27;s theorems, step by step.</description>
+      <itunes:summary>Electrical and Electronic Principles: Reducing a linear circuit to a single source and resistance with Thévenin&#x27;s and Norton&#x27;s theorems, step by step.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/0tQpJZq6x10v1Mgdhe2yCd6yE10.m4a" length="1718254" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-thevenin-s-and-nortons-theorems</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>4:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Source Transformations and Delta</title>
+      <itunes:title>Source Transformations and Delta</itunes:title>
+      <description>Electrical and Electronic Principles: Swapping between voltage and current sources, and delta-wye transformations for networks series and parallel rules can&#x27;t simplify.</description>
+      <itunes:summary>Electrical and Electronic Principles: Swapping between voltage and current sources, and delta-wye transformations for networks series and parallel rules can&#x27;t simplify.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/eL46iu6mL1s2voP7vfsFGyDM58s.m4a" length="1433319" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-source-transformations-and-delta</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>4:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Introduction to thermodynamics</title>
+      <itunes:title>Introduction to thermodynamics</itunes:title>
+      <description>Engineering Science: The first, second and third laws of thermodynamics in a line each.</description>
+      <itunes:summary>Engineering Science: The first, second and third laws of thermodynamics in a line each.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/j89cZL78sSSOTpS9T76v8OR9TLc.m4a" length="884927" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-introduction-to-thermodynamics</guid>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+  </channel>
+</rss>
