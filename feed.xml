@@ -14,7 +14,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 10 Dec 2026 21:47:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:46:49 +0000</lastBuildDate>
     <item>
       <title>Powder Metallurgy</title>
       <itunes:title>Powder Metallurgy</itunes:title>
@@ -193,6 +193,62 @@
       <pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
       <itunes:duration>4:59</itunes:duration>
       <itunes:image href="https://framerusercontent.com/images/y840bpWLHluVUKUCUDI85sM3Th0.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Casting Techniques</title>
+      <itunes:title>Casting Techniques</itunes:title>
+      <description>Engineering Manufacture: Investment casting and hot and cold chamber die casting, with where each is used.</description>
+      <itunes:summary>Engineering Manufacture: Investment casting and hot and cold chamber die casting, with where each is used.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/1xKNvismTOLlEeno4QsxgNSOgnE.m4a" length="3182901" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-casting-techniques-1xKNvismTOLlEeno4QsxgNSOgnE</guid>
+      <pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>6:01</itunes:duration>
+      <itunes:image href="https://framerusercontent.com/images/bFK90XuiJQe1Y055PLvtKLSFFY.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Nodal analysis and source transformations</title>
+      <itunes:title>Nodal analysis and source transformations</itunes:title>
+      <description>Electrical and Electronic Principles: Solving circuits with a mesh impedance matrix, and the four steps of nodal voltage analysis.</description>
+      <itunes:summary>Electrical and Electronic Principles: Solving circuits with a mesh impedance matrix, and the four steps of nodal voltage analysis.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/PzNfpLF6AxUeVO2ZNcvqRhXXk.m4a" length="2692501" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-nodal-analysis-and-source-transformations-PzNfpLF6AxUeVO2ZNcvqRhXXk</guid>
+      <pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>5:09</itunes:duration>
+      <itunes:image href="https://framerusercontent.com/images/czVtLwcwSV1srcE19qSkaOIc.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Stakeholders and micro-economics</title>
+      <itunes:title>Stakeholders and micro-economics</itunes:title>
+      <description>Business Management and Quality: Stakeholders and their competing interests, and how market, command and mixed economies shape engineering businesses.</description>
+      <itunes:summary>Business Management and Quality: Stakeholders and their competing interests, and how market, command and mixed economies shape engineering businesses.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/OxBtBseZMCjGl9k3cWAQFr6rcY.m4a" length="3089912" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-stakeholders-and-micro-economics-OxBtBseZMCjGl9k3cWAQFr6rcY</guid>
+      <pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>5:52</itunes:duration>
+      <itunes:image href="https://framerusercontent.com/images/OssEjtFugVB6VUoBkpc72kCHusA.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Kirchoff’s laws, potential and current dividers and mesh analysis</title>
+      <itunes:title>Kirchoff’s laws, potential and current dividers and mesh analysis</itunes:title>
+      <description>Electrical and Electronic Principles: Voltage and current divider rules, circuit terminology, Kirchhoff&#x27;s current and voltage laws, and mesh analysis.</description>
+      <itunes:summary>Electrical and Electronic Principles: Voltage and current divider rules, circuit terminology, Kirchhoff&#x27;s current and voltage laws, and mesh analysis.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/SpdFRwLtZbjyaF27Zsfs3s4kiE.m4a" length="2647062" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-kirchoff-s-laws-potential-and-current-dividers-and-mesh-anal-SpdFRwLtZbjyaF27Zsfs3s4kiE</guid>
+      <pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>5:05</itunes:duration>
+      <itunes:image href="https://framerusercontent.com/images/xjR3La5VyuoyBX2iFsVpKMByxwY.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <link>https://harrisonnewman.com/notes</link>
