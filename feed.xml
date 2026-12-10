@@ -14,7 +14,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 10 Dec 2026 22:46:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:39:09 +0000</lastBuildDate>
     <item>
       <title>Powder Metallurgy</title>
       <itunes:title>Powder Metallurgy</itunes:title>
@@ -249,6 +249,20 @@
       <pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>5:05</itunes:duration>
       <itunes:image href="https://framerusercontent.com/images/xjR3La5VyuoyBX2iFsVpKMByxwY.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Organisational structures, Governance and Stakeholders</title>
+      <itunes:title>Organisational structures, Governance and Stakeholders</itunes:title>
+      <description>Business Management and Quality: UK business sizes, legal ownership models, governance and the stakeholders an organisation answers to.</description>
+      <itunes:summary>Business Management and Quality: UK business sizes, legal ownership models, governance and the stakeholders an organisation answers to.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/OXqxTvoKEoK5SYyvBVg0rycrWU.m4a" length="3119771" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-organisational-structures-governance-and-stakeholders-OXqxTvoKEoK5SYyvBVg0rycrWU</guid>
+      <pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>5:57</itunes:duration>
+      <itunes:image href="https://framerusercontent.com/images/t63nK6OhsRXu1QumLuZ7W2OBzQ.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <link>https://harrisonnewman.com/notes</link>
