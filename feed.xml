@@ -14,7 +14,49 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 10 Dec 2026 23:39:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:14:18 +0000</lastBuildDate>
+    <item>
+      <title>Matrices 2</title>
+      <itunes:title>Matrices 2</itunes:title>
+      <description>Engineering Analysis 1: The identity matrix and finding the inverse of 2x2 and 3x3 matrices, using the adjoint method and Gauss-Jordan elimination, and checking the result.</description>
+      <itunes:summary>Engineering Analysis 1: The identity matrix and finding the inverse of 2x2 and 3x3 matrices, using the adjoint method and Gauss-Jordan elimination, and checking the result.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/TYtZ1Xdobl9esY0qT4vOhpmg4a8.m4a" length="3182872" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-matrices-2-TYtZ1Xdobl9esY0qT4vOhpmg4a8</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>6:06</itunes:duration>
+      <itunes:image href="https://framerusercontent.com/images/i6Uk6CECDOx0StYJWGbe3LUeHfE.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>Ideal Gases</title>
+      <itunes:title>Ideal Gases</itunes:title>
+      <description>Engineering Science: Applying the ideal gas law and specific heat capacities to find internal energy, enthalpy, work and heat for standard processes in closed and open systems.</description>
+      <itunes:summary>Engineering Science: Applying the ideal gas law and specific heat capacities to find internal energy, enthalpy, work and heat for standard processes in closed and open systems.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/aHVbysAI4B503uExFN4icjbTA.m4a" length="3114050" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-ideal-gases-aHVbysAI4B503uExFN4icjbTA</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>5:55</itunes:duration>
+      <itunes:image href="https://framerusercontent.com/images/UCUDt8GowoBDcDasdXHeQ7L3obs.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
+    <item>
+      <title>First Order RL and RC Circuits</title>
+      <itunes:title>First Order RL and RC Circuits</itunes:title>
+      <description>Electrical and Electronic Principles: How RC and RL circuits move between steady states when a switch is closed or opened, using the time constant and exponential charging and discharging equations.</description>
+      <itunes:summary>Electrical and Electronic Principles: How RC and RL circuits move between steady states when a switch is closed or opened, using the time constant and exponential charging and discharging equations.</itunes:summary>
+      <enclosure url="https://framerusercontent.com/assets/ljxjR01My9ea6dfoZegHBdolRg.m4a" length="3007123" type="audio/x-m4a"/>
+      <guid isPermaLink="false">lecture-notes-first-order-rl-and-rc-circuits-ljxjR01My9ea6dfoZegHBdolRg</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>5:42</itunes:duration>
+      <itunes:image href="https://framerusercontent.com/images/9uE40roq9AoMOCP4PmEEfQtwg.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://harrisonnewman.com/notes</link>
+    </item>
     <item>
       <title>Powder Metallurgy</title>
       <itunes:title>Powder Metallurgy</itunes:title>
